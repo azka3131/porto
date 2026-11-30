@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#152136" />
+  <rect x="24" y="24" width="752" height="452" rx="10" stroke="#2A3B59" stroke-width="1.5" />
+  <rect x="48" y="48" width="704" height="40" rx="6" fill="#1C2B45" />
+  <rect x="48" y="116" width="220" height="328" rx="8" fill="#1C2B45" stroke="#2A3B59" />
+  <rect x="292" y="116" width="460" height="148" rx="8" fill="#1C2B45" stroke="#2A3B59" />
+  <rect x="292" y="288" width="460" height="156" rx="8" fill="#1C2B45" stroke="#2A3B59" />
+  <text x="522" y="196" text-anchor="middle" fill="#A3B3CA" font-family="system-ui, sans-serif" font-size="14">
+    [Tangkapan layar halaman informasi]
+  </text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#152136" />
+  <rect x="24" y="24" width="752" height="452" rx="10" stroke="#2A3B59" stroke-width="1.5" />
+  <rect x="48" y="48" width="704" height="40" rx="6" fill="#1C2B45" />
+  <circle cx="72" cy="68" r="5" fill="#2A3B59" />
+  <circle cx="90" cy="68" r="5" fill="#2A3B59" />
+  <circle cx="108" cy="68" r="5" fill="#2A3B59" />
+  <rect x="48" y="116" width="320" height="24" rx="4" fill="#1C2B45" />
+  <rect x="48" y="156" width="240" height="14" rx="4" fill="#2A3B59" />
+  <rect x="48" y="182" width="280" height="14" rx="4" fill="#2A3B59" />
+  <rect x="48" y="220" width="128" height="36" rx="6" fill="#6EA8FE" fill-opacity="0.22" stroke="#6EA8FE" stroke-opacity="0.45" />
+  <rect x="416" y="116" width="336" height="200" rx="8" fill="#1C2B45" stroke="#2A3B59" />
+  <rect x="48" y="348" width="218" height="96" rx="8" fill="#1C2B45" stroke="#2A3B59" />
+  <rect x="291" y="348" width="218" height="96" rx="8" fill="#1C2B45" stroke="#2A3B59" />
+  <rect x="534" y="348" width="218" height="96" rx="8" fill="#1C2B45" stroke="#2A3B59" />
+  <text x="584" y="222" text-anchor="middle" fill="#A3B3CA" font-family="system-ui, sans-serif" font-size="14">
+    [Pratinjau Website Profil SDN Sesepan 02]
+  </text>
+</svg>

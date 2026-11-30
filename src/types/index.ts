@@ -1,0 +1,8 @@
+export type { ProfileData } from './profile'
+export type { NavItem, NavigationData } from './navigation'
+export type { SkillGroup, SkillsData } from './skills'
+export type { ProjectItem, ProjectScreenshot } from './projects'
+export type { ExperienceItem } from './experience'
+export type { EducationItem } from './education'
+export type { CertificateItem } from './certificates'
+export type { ContactItem, ContactData, ContactMethodType } from './contact'
